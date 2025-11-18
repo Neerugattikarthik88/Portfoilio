@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Neerugatti Karthik — Front-end Developer</title>
+  <style>
+    :root{
+      --bg1:#f5fbff; --bg2:#f7f0ff; --accent:#5b6cff; --muted:#6b7280; --card:#ffffff;
+      --glass: rgba(255,255,255,0.6);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;background:linear-gradient(135deg,var(--bg1),var(--bg2));color:#0f172a;padding:28px}
+    .container{max-width:1100px;margin:0 auto}
+    header{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+    .name{font-size:22px;font-weight:800}
+    .sub{color:var(--muted);font-size:13px}
+    nav a{margin-left:14px;color:var(--muted);text-decoration:none}
+
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:center;margin-top:18px}
+    .hero h1{font-size:34px;margin:0}
+    .hero p{color:var(--muted);line-height:1.5}
+    .cta a{display:inline-block;margin-right:10px;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+    .email{background:var(--accent);color:white}
+    .link{border:1px solid rgba(15,23,42,0.08);background:white;color:#0f172a}
+
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.85));border-radius:14px;padding:18px;box-shadow:0 8px 30px rgba(11,12,24,0.06)}
+    .stats{display:flex;gap:12px;justify-content:space-between;margin-top:12px}
+    .stat{flex:1;text-align:center}
+    .stat strong{display:block;font-size:20px}
+    .small{font-size:12px;color:var(--muted)}
+
+    /* Projects grid */
+    .section{margin-top:36px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:14px}
+    .proj{border-radius:12px;padding:16px;background:linear-gradient(135deg,rgba(255,255,255,0.9),rgba(245,247,255,0.9));position:relative;overflow:hidden}
+    .thumb{height:140px;border-radius:8px;background:linear-gradient(90deg,#e6f0ff,#f6e9ff);display:flex;align-items:center;justify-content:center;color:var(--accent);font-weight:700;margin-bottom:12px}
+    .proj h4{margin:0 0 8px 0}
+    .proj p{color:var(--muted);font-size:13px;margin:0}
+    .tech{margin-top:10px;font-size:12px;color:var(--muted)}
+    .links{margin-top:10px}
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:linear-gradient(90deg,#eef2ff,#fdf2ff);border:1px solid rgba(91,108,255,0.12);font-size:12px;margin-right:8px}
+
+    /* Skills */
+    .skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+    .skill{padding:10px 12px;border-radius:10px;background:linear-gradient(90deg,#fff,#fbfbff);border:1px solid rgba(15,23,42,0.05);font-size:13px}
+
+    /* Experience */
+    .exp-list{margin-top:12px;display:flex;flex-direction:column;gap:12px}
+    .exp-item{display:flex;justify-content:space-between;align-items:center;padding:12px;border-radius:10px;background:var(--card);box-shadow:0 6px 18px rgba(11,12,24,0.04)}
+    .role{font-weight:700}
+    .meta{font-size:12px;color:var(--muted)}
+
+    /* Contact */
+    .contact{margin-top:18px;padding:16px;border-radius:12px;background:linear-gradient(180deg,#fff,#fbfdff)}
+    .form{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+    .form input,.form textarea{padding:10px;border-radius:8px;border:1px solid rgba(15,23,42,0.06);font-size:14px}
+    .form textarea{grid-column:1/3}
+    .btn{padding:10px 14px;border-radius:8px;border:none;background:var(--accent);color:white;font-weight:700}
+
+    footer{margin-top:26px;text-align:center;color:var(--muted)}
+
+    @media(max-width:880px){
+      .hero{grid-template-columns:1fr}
+      .card{order:2}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <div class="name">Neerugatti Karthik</div>
+        <div class="sub">Front-end Developer • React &amp; JavaScript</div>
+      </div>
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <h1>Hi — I’m Karthik. I build modern, accessible front-end apps.</h1>
+          <p>I focus on responsive UI, performance and converting designs into polished components. I work mainly with React, modern JS and CSS.</p>
+
+          <div style="margin-top:14px" class="cta">
+            <a class="email" href="mailto:neerugattikarthik88@gmail.com">Email me</a>
+            <a class="link" href="https://github.com/settings/profile" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="link" href="https://www.linkedin.com/in/neerugatti-karthik-7b636a329" target="_blank" rel="noreferrer">LinkedIn</a>
+          </div>
+
+          <div style="margin-top:16px">
+            <div class="small"><strong>Location:</strong> Chittoor, India</div>
+            <div class="small"><strong>Phone:</strong> +91 9347845781</div>
+          </div>
+        </div>
+
+        <aside class="card">
+          <h3 style="margin:0">Quick stats</h3>
+          <div class="stats">
+            <div class="stat"><strong>3+</strong><span class="small">Web apps</span></div>
+            <div class="stat"><strong>React</strong><span class="small">Primary stack</span></div>
+            <div class="stat"><strong>8.5</strong><span class="small">Degree CGPA</span></div>
+          </div>
+
+          <div style="margin-top:12px">
+            <div class="small"><strong>Availability</strong></div>
+            <div class="small">Open to front-end roles, contract or remote work.</div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="skills" class="section">
+        <h3>Skills</h3>
+        <div class="skills">
+          <div class="skill">HTML</div>
+          <div class="skill">CSS</div>
+          <div class="skill">JavaScript (ES6+)</div>
+          <div class="skill">React</div>
+          <div class="skill">Tailwind / CSS Modules</div>
+          <div class="skill">Accessibility</div>
+          <div class="skill">Performance</div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <h3>Selected projects</h3>
+          <div class="small">Case studies and source on request</div>
+        </div>
+
+        <div class="grid">
+          <article class="proj">
+            <div class="thumb">COVID-19</div>
+            <h4>COVID-19 Dashboard</h4>
+            <p>Interactive dashboard for trends and vaccination stats. Charts, filters and automated ETL.</p>
+            <div class="tech"><span class="pill">React</span><span class="pill">Tableau</span><span class="pill">SQL</span></div>
+            <div class="links"><a href="#" target="_blank">Live demo</a> • <a href="#" target="_blank">Source</a></div>
+          </article>
+
+          <article class="proj">
+            <div class="thumb">WALMART</div>
+            <h4>Walmart Sales Analysis</h4>
+            <p>Sales dashboard with KPIs and slicers to analyze 45k+ records and promo efficiency.</p>
+            <div class="tech"><span class="pill">Power BI</span><span class="pill">MySQL</span></div>
+            <div class="links"><a href="#" target="_blank">Live demo</a> • <a href="#" target="_blank">Source</a></div>
+          </article>
+
+          <article class="proj">
+            <div class="thumb">PORTF</div>
+            <h4>Portfolio &amp; Mini Apps</h4>
+            <p>Small full-stack apps with CRUD, auth and responsive UI — React + Flask/Django backends.</p>
+            <div class="tech"><span class="pill">React</span><span class="pill">Flask</span></div>
+            <div class="links"><a href="#" target="_blank">Source</a></div>
+          </article>
+
+          <article class="proj">
+            <div class="thumb">OPEN</div>
+            <h4>Open for collaboration</h4>
+            <p>Available for design-to-code, component libraries and performance optimizations.</p>
+            <div class="tech"><span class="pill">UI</span><span class="pill">Accessibility</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience" class="section">
+        <h3>Experience</h3>
+        <div class="exp-list">
+          <div class="exp-item">
+            <div>
+              <div class="role">AI / Data Science Intern — Intellipaat</div>
+              <div class="meta">Apr 2025 – Present • Chittoor</div>
+            </div>
+            <div class="meta">Tuned models; EDA on 50K+ records</div>
+          </div>
+
+          <div class="exp-item">
+            <div>
+              <div class="role">Java Full Stack Intern — Asar IT</div>
+              <div class="meta">Jun 2024 – Sep 2024</div>
+            </div>
+            <div class="meta">Built &amp; deployed 3+ web apps</div>
+          </div>
+
+          <div class="exp-item">
+            <div>
+              <div class="role">Python Full Stack Intern — L&amp;T EduTech</div>
+              <div class="meta">Apr 2024 – Jul 2024</div>
+            </div>
+            <div class="meta">Full stack apps; backend optimizations</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="contact">
+          <h3>Contact</h3>
+          <div class="small">Email: neerugattikarthik88@gmail.com • Phone: +91 9347845781</div>
+
+          <form class="form" style="margin-top:12px" onsubmit="return false;">
+            <input placeholder="Your name" />
+            <input placeholder="Your email" />
+            <textarea rows="4" placeholder="Message"></textarea>
+            <button type="button" class="btn">Send message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      © 2025 Neerugatti Karthik — Front-end developer
+    </footer>
+  </div>
+</body>
+</html>
